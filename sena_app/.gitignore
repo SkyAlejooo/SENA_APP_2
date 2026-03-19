@@ -1,0 +1,25 @@
+# Crea/actualiza el .gitignore
+cat > .gitignore << 'EOF'
+# Django / Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+venv/
+env/
+*.log
+*.pot
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Migrations cache
+*/migrations/__pycache__/
+*/*/migrations/__pycache__/
+
+# Coverage / tests
+.coverage
+htmlcov/
+EOF

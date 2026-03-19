@@ -16,9 +16,9 @@
       <div class="small text-muted">Documento: {{ object.documento_identidad }}</div>
     </div>
     <div class="ms-auto d-flex flex-wrap gap-2">
-      <a href="{% url 'aprendiz_update' object.id %}" class="btn btn-warning"><i class="bi bi-pencil-square"></i> Editar</a>
+      <a href="{% url 'aprendices:editar_aprendiz' object.id %}" class="btn btn-warning"><i class="bi bi-pencil-square"></i> Editar</a>  <!-- CAMBIADO -->
       <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#confirmDeleteAprendizModal"><i class="bi bi-trash"></i> Eliminar</button>
-      <a href="{% url 'lista_aprendices' %}" class="btn btn-secondary"><i class="bi bi-arrow-left"></i> Volver</a>
+      <a href="{% url 'aprendices:lista_aprendices' %}" class="btn btn-secondary"><i class="bi bi-arrow-left"></i> Volver</a>  <!-- CAMBIADO -->
     </div>
   </div>
   <div class="card-body">
@@ -62,7 +62,7 @@
       <div class="modal-body">¿Seguro que deseas eliminar este aprendiz? Esta acción no se puede deshacer.</div>
       <div class="modal-footer">
         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
-        <form action="{% url 'aprendiz_delete' object.id %}" method="post" class="d-inline">
+        <form action="{% url 'aprendices:eliminar_aprendiz' object.id %}" method="post" class="d-inline">  <!-- CAMBIADO -->
           {% csrf_token %}
           <button type="submit" class="btn btn-danger">Eliminar</button>
         </form>

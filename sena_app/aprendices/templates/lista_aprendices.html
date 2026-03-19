@@ -19,7 +19,7 @@
           {{ mis_aprendices|length }}
         {% endif %}
       </span>
-      <a href="{% url 'aprendiz_create' %}" class="btn btn-primary shadow-sm">
+      <a href="{% url 'aprendices:crear_aprendiz' %}" class="btn btn-primary shadow-sm">
         <span class="fw-semibold">+ Nuevo Aprendiz</span>
       </a>
       <a href="{% url 'admin:index' %}" class="btn btn-outline-dark shadow-sm">
@@ -82,9 +82,9 @@
               <td>{{ x.programa }}</td>
               <td class="text-end">
                 <div class="btn-group btn-group-sm" role="group">
-                  <a href="{% url 'aprendiz_detail' x.id %}" class="btn btn-outline-primary" title="Ver"><i class="bi bi-eye"></i></a>
-                  <a href="{% url 'aprendiz_update' x.id %}" class="btn btn-outline-warning" title="Editar"><i class="bi bi-pencil"></i></a>
-                  <a href="{% url 'aprendiz_delete' x.id %}" class="btn btn-outline-danger" title="Eliminar"><i class="bi bi-trash"></i></a>
+                  <a href="{% url 'aprendices:detalle_aprendiz' x.id %}" class="btn btn-outline-primary" title="Ver"><i class="bi bi-eye"></i></a>
+                  <a href="{% url 'aprendices:editar_aprendiz' x.id %}" class="btn btn-outline-warning" title="Editar"><i class="bi bi-pencil"></i></a>
+                  <a href="{% url 'aprendices:eliminar_aprendiz' x.id %}" class="btn btn-outline-danger" title="Eliminar"><i class="bi bi-trash"></i></a>
                 </div>
               </td>
             </tr>

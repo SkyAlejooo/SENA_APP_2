@@ -17,7 +17,7 @@
       <div class="home-actions d-grid gap-3">
         <!-- Agrupado: acción + thumbnail AL LADO (fuera del <a>) -->
         <div class="action-row d-flex align-items-center gap-3">
-          <a href="{% url 'lista_aprendices' %}" class="action-card d-flex align-items-center gap-3 p-3 rounded text-decoration-none" aria-label="Ver Aprendices">
+          <a href="{% url 'aprendices:lista_aprendices' %}" class="action-card d-flex align-items-center gap-3 p-3 rounded text-decoration-none" aria-label="Ver Aprendices">  <!-- CAMBIADO -->
             <div class="action-icon bg-accent-soft rounded-3 d-flex align-items-center justify-content-center"><i class="bi bi-people-fill text-accent fs-4"></i></div>
             <div>
               <div class="h6 mb-0 action-title">Ver Aprendices</div>
@@ -27,7 +27,7 @@
           </a>
         </div>
 
-        <a href="{% url 'aprendiz_create' %}" class="action-card d-flex align-items-center gap-3 p-3 rounded text-decoration-none" aria-label="Registrar Aprendiz">
+        <a href="{% url 'aprendices:crear_aprendiz' %}" class="action-card d-flex align-items-center gap-3 p-3 rounded text-decoration-none" aria-label="Registrar Aprendiz">  <!-- CAMBIADO -->
           <div class="action-icon bg-accent-soft rounded-3 d-flex align-items-center justify-content-center"><i class="bi bi-person-plus text-accent fs-4"></i></div>
           <div>
             <div class="h6 mb-0 action-title">Registrar Aprendiz</div>
@@ -36,7 +36,7 @@
           <div class="ms-auto text-muted"><i class="bi bi-arrow-right-short fs-3"></i></div>
         </a>
 
-        <!-- Agrupado: acción + thumbnail AL LADO (fuera del <a>) -->
+        <!-- COMENTADO TEMPORALMENTE - URLs de instructores y programas
         <div class="action-row d-flex align-items-center gap-3">
           <a href="{% url 'lista_instructores' %}" class="action-card d-flex align-items-center gap-3 p-3 rounded text-decoration-none" aria-label="Ver Instructores">
             <div class="action-icon bg-accent-soft rounded-3 d-flex align-items-center justify-content-center"><i class="bi bi-briefcase-fill text-accent fs-4"></i></div>
@@ -74,6 +74,7 @@
           </div>
           <div class="ms-auto text-muted"><i class="bi bi-arrow-right-short fs-3"></i></div>
         </a>
+        -->
       </div>
     </div>
   </div>

@@ -1,5 +1,6 @@
 from django.db import models
 
+
 class Aprendiz(models.Model):
     documento_identidad = models.CharField(max_length=50, unique=True)
     nombre = models.CharField(max_length=100)
@@ -11,5 +12,7 @@ class Aprendiz(models.Model):
     programa = models.CharField(max_length=150)
 
     def __str__(self):
-        return f"{self.nombre} {self.apellido} - {self.documento_identidad}"
-# Create your models here.
+        return f"{self.nombre} {self.apellido}"
+
+    def nombre_completo(self):
+        return f"{self.nombre} {self.apellido}"
